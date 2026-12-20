@@ -1,0 +1,40 @@
+# 默认调研输出目录（原始快照、抽帧、音轨与阅读稿）
+trending-words/
+
+# 媒体与转写产物
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# 报告与导出文件
+*.docx
+*.pdf
+*.xlsx
+*.xls
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# 凭据、环境配置与临时日志
+.env
+.env.*
+*.log
+*cookie*
+*token*
+.DS_Store
+Thumbs.db
